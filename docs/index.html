@@ -467,6 +467,39 @@
                     </a>
                 </div>
             </article>
+            <!-- 6º Semestre -->
+            <article
+                class="snap-center shrink-0 w-[85vw] md:w-[60vw] lg:w-[45vw] rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 shadow-xl flex flex-col">
+                <button type="button" onclick="openLightbox('imagens/6sem.webp', 'Chatbot PROCON Jacareí — 6DSM – 2º Sem. 2026')"
+                    class="relative block w-full aspect-[16/9] bg-gray-100 dark:bg-zinc-800 group cursor-pointer"
+                    aria-label="Ampliar imagem do projeto Chatbot PROCON Jacareí">
+                    <img decoding="async" alt="Chatbot PROCON Jacareí" class="w-full h-full object-contain" src="imagens/6sem.webp" loading="lazy" />
+                    <span class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></span>
+                </button>
+                <div class="p-6 flex flex-col gap-3 flex-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-primary/10 text-primary" data-i18n="academic_6sem_sem">6DSM – 2º Sem. 2026</span>
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-sage/20 text-[#4f6a5e] dark:text-sage-light" data-i18n="academic_6sem_role">Desenvolvedora</span>
+                    </div>
+                    <h4 class="text-2xl font-bold text-[#181113] dark:text-white" data-i18n="academic_6sem_title">Chatbot PROCON Jacareí</h4>
+                    <p class="text-sm text-gray-600 dark:text-gray-300" data-i18n="academic_6sem_desc">Chatbot integrado ao WhatsApp com apoio de IA para orientar consumidores sobre seus direitos em parceria com o PROCON de Jacareí-SP, com agendamento presencial e painel web administrativo.</p>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-primary mb-2" data-i18n="label_contribution">Minha contribuição</p>
+                        <ul class="list-disc pl-5 space-y-1 text-sm text-gray-700 dark:text-gray-200">
+                            <li data-i18n="academic_6sem_c1">Motor de conversa do chatbot em Node.js/TypeScript, validação dos 9 fluxos do PROCON e testes automatizados em Vitest</li>
+                            <li data-i18n="academic_6sem_c2">Integração com WhatsApp via QR Code (Baileys) e fluxo conversacional de agendamento presencial</li>
+                            <li data-i18n="academic_6sem_c3">Interface web do simulador de chat em React, integração com o painel administrativo e conexão com PostgreSQL/Docker</li>
+                        </ul>
+                    </div>
+                    <p class="text-[11px] font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">TypeScript, Node.js, Express, React, PostgreSQL, Docker, Baileys (WhatsApp), IA</p>
+                    <a href="https://github.com/TechWizards-Tech/DSM-6" target="_blank" rel="noopener noreferrer"
+                        aria-label="Ver repositório do projeto do 6º semestre no GitHub"
+                        class="mt-auto self-start inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-white text-sm font-bold shadow-lg shadow-primary/30 hover:bg-black transition-colors">
+                        <span class="material-symbols-outlined text-lg">code</span>
+                        <span data-i18n="link_github">Ver no GitHub</span>
+                    </a>
+                </div>
+            </article>
 
             <!-- ======= NOVOS PROJETOS ACADÊMICOS =======
                  Para adicionar o próximo semestre, copie um <article> acima e troque:
@@ -869,6 +902,13 @@
                 academic_5sem_c1: "Modelagem do banco com Prisma (User, Athlete, Session, Alert)",
                 academic_5sem_c2: "Provisionamento do PostgreSQL no Supabase e migrations",
                 academic_5sem_c3: "Algoritmo de detecção de anomalias e criptografia AES-256-GCM do nome do atleta",
+                academic_6sem_sem: "6DSM – 2º Sem. 2026",
+                academic_6sem_role: "Desenvolvedora",
+                academic_6sem_title: "Chatbot PROCON Jacareí",
+                academic_6sem_desc: "Chatbot integrado ao WhatsApp com apoio de IA para orientar consumidores sobre seus direitos em parceria com o PROCON de Jacareí-SP, com agendamento presencial e painel web administrativo.",
+                academic_6sem_c1: "Motor de conversa do chatbot em Node.js/TypeScript, validação dos 9 fluxos do PROCON e testes automatizados em Vitest",
+                academic_6sem_c2: "Integração com WhatsApp via QR Code (Baileys) e fluxo conversacional de agendamento presencial",
+                academic_6sem_c3: "Interface web do simulador de chat em React, integração com o painel administrativo e conexão com PostgreSQL/Docker",
                 label_contribution: "Minha contribuição",
                 section_labs_kicker: "Integrações & Dados",
                 section_labs_title: "Projetos Profissionais",
@@ -962,6 +1002,13 @@
                 academic_5sem_c1: "Database modeling with Prisma (User, Athlete, Session, Alert)",
                 academic_5sem_c2: "PostgreSQL provisioning on Supabase and migrations",
                 academic_5sem_c3: "Anomaly detection algorithm and AES-256-GCM encryption of athlete names",
+                academic_6sem_sem: "6DSM – 2nd Sem. 2026",
+                academic_6sem_role: "Developer",
+                academic_6sem_title: "PROCON Jacareí Chatbot",
+                academic_6sem_desc: "WhatsApp-integrated AI-assisted chatbot guiding consumers on their rights in partnership with PROCON Jacareí-SP, featuring in-person appointment scheduling and an administrative web panel.",
+                academic_6sem_c1: "Chatbot conversation engine in Node.js/TypeScript, validation of the 9 PROCON decision flows, and Vitest automated tests",
+                academic_6sem_c2: "WhatsApp integration via QR Code (Baileys) and conversational in-person scheduling flow",
+                academic_6sem_c3: "React web chat simulator interface, integration with the admin panel, and PostgreSQL/Docker setup",
                 label_contribution: "My contribution",
                 section_labs_kicker: "Integrations & Data",
                 section_labs_title: "Professional Projects",

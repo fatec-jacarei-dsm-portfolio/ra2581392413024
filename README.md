@@ -9,3 +9,5 @@
 
 
 🎤 [Pitch de Apresentação (vídeo)](https://www.youtube.com/watch?v=hTJwV_-c-Og)
+
+🎤 [Apresentação Atualização Portfólio (vídeo)](https://www.youtube.com/watch?v=dKgK_f_a9-U&feature=youtu.be)
