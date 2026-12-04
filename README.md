@@ -21,7 +21,7 @@
 
 ## 🔗 Links Principais
 
-- 👉 **[Acessar meu Portfólio Online](https://ferreira-me.github.io)**
+
 - 🎤 **[Apresentação Final — Portfólio (Vídeo Pitch)](https://www.youtube.com/watch?v=dKgK_f_a9-U&feature=youtu.be)**
 
 ---
