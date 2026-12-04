@@ -8,7 +8,8 @@
 
 <br />
 
-[![Acessar Portfólio Online](https://img.shields.io/badge/Acessar%20Portf%C3%B3lio%20Online-e6195d?style=for-the-badge&logo=githubpages&logoColor=white)](https://ferreira-me.github.io)
+[![Acessar Portfólio Online](https://img.shields.io/badge/Acessar%20Portf%C3%B3lio%20Online-e6195d?style=for-the-badge&logo=githubpages&logoColor=white)](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392413024/)
+
 [![Apresentação Final - Portfólio](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o%20Final%20--%20Portf%C3%B3lio-181113?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/watch?v=dKgK_f_a9-U&feature=youtu.be)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariafs15)
